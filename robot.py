@@ -9,7 +9,7 @@ from gobetweenhomes import *
 hub = InventorHub()
 timer = StopWatch()
 drivebase.heading_control.target_tolerances()
-selection = hub_menu(0, 1, 2, 3, 4, 'R', 'L', '*')
+selection = hub_menu(0, 1, 2, 3, 4, 5, 'R', 'L', '*')
 timer.reset()
 if selection == 0:
     import ForestElderFlipped
@@ -20,7 +20,9 @@ elif selection == 2:
 elif selection == 3:
     import newdrone
 elif selection == 4:
-    import RE_vine_and_reaching_roots
+    import ROCK 
+elif selection == 5:
+    import vine_and_reaching_roots
 elif selection == 'R':
     #This starts in the right home and goes to the left.
     homebase(-90)
