@@ -20,9 +20,9 @@ elif selection == 2:
 elif selection == 3:
     import Map_CollinAttachent
 elif selection == 4:
-    import ROCK 
-elif selection == 5:
     import vine_and_reaching_roots
+elif selection == 5:
+    import ROCK
 elif selection == 'R':
     #This starts in the right home and goes to the left.
     homebase(-90)
