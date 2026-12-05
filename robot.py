@@ -16,9 +16,9 @@ if selection == 0:
 elif selection == 1:
     import rightmaprun
 elif selection == 2:
-    import Map_CollinAttachent
-elif selection == 3:
     import newdrone
+elif selection == 3:
+    import Map_CollinAttachent
 elif selection == 4:
     import ROCK 
 elif selection == 5:
